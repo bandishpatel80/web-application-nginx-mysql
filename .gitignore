@@ -1,0 +1,27 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database files
+mysql-data/
+db.sqlite3
+
+# Temporary editor files
+*.swp
+*.swo
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
